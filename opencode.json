@@ -16,10 +16,17 @@
             "context": 32768,
             "output": 4096
           }
+        },
+        "devstral-coding": {
+          "name": "Devstral Small 2 24B",
+          "limit": {
+            "context": 8192,
+            "output": 2048
+          }
         }
       }
     }
   },
-  "model": "ollama-local/gpt-oss-coding",
-  "small_model": "ollama-local/gpt-oss-coding"
+  "model": "ollama-local/devstral-coding",
+  "small_model": "ollama-local/devstral-coding"
 }
