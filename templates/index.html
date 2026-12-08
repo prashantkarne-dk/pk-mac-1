@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Animal Atlas – All Animals</title>
+</head>
+<body>
+    <h1>Animal Atlas</h1>
+    <ul>
+    {% for slug, title in animals %}
+        <li><a href="{{ url_for('animal_page', slug=slug) }}">{{ title }}</a></li>
+    {% endfor %}
+    </ul>
+</body>
+</html>
